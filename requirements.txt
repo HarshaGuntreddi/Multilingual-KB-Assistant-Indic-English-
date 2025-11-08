@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+qdrant-client
+redis
+python-dotenv
+sentence-transformers
+rank-bm25
+indic-nlp-library
+torch

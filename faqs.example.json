@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "lang": "en",
+    "question": "How do I reset my account password?",
+    "answer": "Go to settings, choose Security, click Reset Password and follow the steps shown there.",
+    "tags": [
+      "account",
+      "password"
+    ]
+  },
+  {
+    "id": "2",
+    "lang": "hi",
+    "question": "मैं पासवर्ड कैसे बदलूं?",
+    "answer": "सेटिंग में जाएं, सिक्योरिटी चुनें, फिर पासवर्ड बदलने वाला विकल्प चुनें।",
+    "tags": [
+      "account",
+      "password",
+      "hi"
+    ]
+  },
+  {
+    "id": "3",
+    "lang": "ta",
+    "question": "என் கணக்கு பூட்டப்பட்டால் என்ன செய்ய வேண்டும்?",
+    "answer": "உங்கள் பதிவு செய்யப்பட்ட மொபைல் எண்ணால் OTP சரிபார்த்து account unlock செய்யலாம்.",
+    "tags": [
+      "lock",
+      "account",
+      "ta"
+    ]
+  }
+]
